@@ -1,0 +1,3 @@
+dqs_tx_81_selectio_wiz.v,verilog,xil_defaultlib,../../../../DDR3.gen/sources_1/ip/dqs_tx_81/dqs_tx_81_selectio_wiz.v,incdir="../../../../../../../tools/Xilinx/2025.2/data/rsb/busdef"
+dqs_tx_81.v,verilog,xil_defaultlib,../../../../DDR3.gen/sources_1/ip/dqs_tx_81/dqs_tx_81.v,incdir="../../../../../../../tools/Xilinx/2025.2/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

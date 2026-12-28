@@ -1,0 +1,8 @@
+verilog xil_defaultlib -i "../../../../../../../tools/Xilinx/2025.2/data/rsb/busdef" \
+"../../../../DDR3.gen/sources_1/ip/dqs_rx_81/dqs_rx_81_selectio_wiz.v" \
+"../../../../DDR3.gen/sources_1/ip/dqs_rx_81/dqs_rx_81.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
